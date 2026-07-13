@@ -1,0 +1,6 @@
+{
+  "name": "AV Lashes Dashboard",
+  "description": "A luxury mobile dashboard and client booking experience for AV Lashes in Coventry, featuring high-fidelity screen views, live service booking, scheduling slots, and secure mock checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", serif;
+  --font-sans: "DM Sans", sans-serif;
+  
+  --color-gold-light: #fedeb2;
+  --color-gold-primary: #e2c399;
+  --color-gold-dark: #c5a880;
+  
+  --color-luxury-bg: #131313;
+  --color-luxury-surface-lowest: #0e0e0e;
+  --color-luxury-surface-low: #1c1b1b;
+  --color-luxury-surface: #201f1f;
+  --color-luxury-surface-high: #2a2a2a;
+  --color-luxury-surface-highest: #353534;
+  --color-luxury-on-surface: #e5e2e1;
+  --color-luxury-on-surface-variant: #d1c5b8;
+  --color-luxury-outline: #998f83;
+  --color-luxury-outline-variant: #4d463c;
+}
+
+/* Custom styles and helper classes */
+body {
+  background-color: #1c1b1b;
+  color: #e5e2e1;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.gold-glint {
+  border: 1px solid rgba(197, 168, 128, 0.15);
+}
+
+.gold-glint-active {
+  border: 1px solid rgba(197, 168, 128, 0.8);
+  box-shadow: 0 0 15px rgba(197, 168, 128, 0.12);
+}
+
+.luxury-blur {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
